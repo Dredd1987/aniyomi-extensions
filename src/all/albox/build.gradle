@@ -1,0 +1,11 @@
+ext {
+    extName = 'Albox'
+    extClass = '.Albox'
+    extVersionCode = 1
+    isNsfw = false
+}
+
+apply from: "$rootDir/common.gradle"
+
+dependencies {
+}
